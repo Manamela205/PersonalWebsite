@@ -4,9 +4,9 @@ import { ThemeProvider } from "next-themes";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Lucky Manamela | Junior AI Engineer & Data Scientist",
+  title: "Lucky Manamela | Junior Data Engineer & Data Scientist",
   description:
-    "Junior AI Engineer, Data Scientist, BI & Cloud Analyst. Experienced in Python, SQL, Power BI, Azure, machine learning, and deploying cloud-based AI applications.",
+    "Junior Data Engineer, Data Scientist, BI and Cloud Engineer with experience in Python, SQL, Power BI, Azure, machine learning, and data engineering.",
 };
 
 export default function RootLayout({

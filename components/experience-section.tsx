@@ -18,9 +18,9 @@ const experiences: ExperienceItem[] = [
     type: "Contract",
     icon: Briefcase,
     responsibilities: [
-      "Built reports using Magellan Analytics Designer.",
-      "Used Oracle SQL Developer to create complex SQL queries to extract and clean data.",
-      "Monitored the performance of the Oracle Database on the Linux server.",
+      "Build reports using Magellan Analytics Designer.",
+      "Use Oracle SQL Developer to create complex SQL queries that extract and clean data.",
+      "Monitor Oracle Database performance on a Linux server.",
     ],
     technologies: [
       "Magellan Analytics Designer",

@@ -144,7 +144,7 @@ export function ContactSection() {
                 Location
               </h3>
               <p className="text-sm text-muted-foreground">
-                Tembisa, Phomolong, 1632
+                Chloorkop, Phomolong, 1619
               </p>
               <p className="text-sm text-muted-foreground">Gauteng, South Africa</p>
             </div>

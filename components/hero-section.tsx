@@ -77,7 +77,7 @@ export function HeroSection() {
               Based in
             </p>
             <p className="text-sm font-semibold text-foreground">
-              Tembisa, Gauteng, SA
+              Chloorkop, Phomolong
             </p>
           </div>
         </div>

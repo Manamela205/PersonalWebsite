@@ -9,21 +9,21 @@ const highlights = [
   },
   {
     icon: Cloud,
-    title: "Cloud & Azure",
+    title: "Cloud & BI",
     description:
-      "Deploying AI applications on Azure App Service, Blob Storage, Custom Vision, and Microsoft Fabric.",
+      "Deploying AI applications on Azure while building executive Power BI dashboards with DAX.",
   },
   {
     icon: Database,
     title: "Data Engineering",
     description:
-      "Designing ETL pipelines, data warehouses, and processing data with Databricks and SQL Server.",
+      "Supporting ETL pipelines, data warehouses, Oracle databases, and Linux-based reporting environments.",
   },
   {
     icon: BarChart3,
-    title: "BI & Analytics",
+    title: "Analytics & Delivery",
     description:
-      "Creating executive-level Power BI dashboards with DAX, integrated with Azure and SQL Server datasets.",
+      "Turning complex data into reporting insights using SQL, Databricks, Elastic Stack, and Agile delivery.",
   },
 ];
 
@@ -40,21 +40,17 @@ export function AboutSection() {
 
         <div className="mb-16 max-w-3xl">
           <p className="mb-4 leading-relaxed text-muted-foreground">
-            I am a results-oriented Data Science professional and Microsoft
-            Certified Fabric Analytics Engineer with a strong foundation in data
-            architecture and business intelligence. Having completed an Honors
-            Degree in Data Science at Belgium Campus iTversity, I bring hands-on
-            experience from my tenure as a Graduate Data Scientist at Sambe
-            Consulting, where I specialized in transforming complex datasets
-            into actionable business insights.
+            I am a Junior Data Engineer, Data Scientist, BI and Cloud Engineer
+            with practical experience gained through a completed Graduate Data
+            Scientist contract at Sambe Consulting and a current Data Reporting
+            and Analytics internship at Faranani Doctec.
           </p>
           <p className="mb-8 leading-relaxed text-muted-foreground">
-            My expertise spans the entire data lifecycle—from designing robust
-            ETL pipelines and data warehouses to deploying cloud-based AI and
-            computer vision models. With deep proficiency in Python, SQL, Power
-            BI, and Azure, I focus on building scalable and explainable AI
-            solutions that drive continuous improvement and deliver measurable
-            value in enterprise environments.
+            My experience includes Python, SQL, Power BI, Azure, machine
+            learning, computer vision, ETL pipelines, data warehousing, Oracle,
+            Linux, Microsoft Fabric, and Databricks. I build predictive and
+            explainable AI solutions, executive dashboards, and enterprise
+            reports through responsive, data-driven and Agile project delivery.
           </p>
 
           <div className="grid gap-4 md:grid-cols-2">
@@ -72,8 +68,7 @@ export function AboutSection() {
                 BI & Visualization
               </h4>
               <p className="text-sm text-muted-foreground">
-                Power BI, Microsoft Excel Pivot Tables, SSRS (SQL Server
-                Reporting Services)
+                Power BI, DAX, executive dashboards, Magellan Analytics Designer
               </p>
             </div>
             <div>
@@ -81,8 +76,7 @@ export function AboutSection() {
                 Data Management & ETL
               </h4>
               <p className="text-sm text-muted-foreground">
-                Talend, SSIS (SQL Server Integration Services), Data
-                Warehousing, Data Mining
+                SSIS, data warehousing, data modeling, Databricks, Elastic Stack
               </p>
             </div>
             <div>
@@ -90,8 +84,8 @@ export function AboutSection() {
                 Cloud & Machine Learning
               </h4>
               <p className="text-sm text-muted-foreground">
-                Azure, Oracle PL/SQL, Machine Learning, Generative AI (Prompt
-                Engineering)
+                Azure, Microsoft Fabric, scikit-learn, computer vision,
+                Grad-CAM, Flask REST APIs
               </p>
             </div>
           </div>

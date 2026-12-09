@@ -28,6 +28,11 @@ const skills: Skill[] = [
   { name: "Database Administration", level: 85, category: "Data Eng" },
   { name: "Linux", level: 75, category: "Data Eng" },
   { name: "Oracle", level: 70, category: "Cloud" },
+  { name: "Oracle SQL Developer", level: 78, category: "Data Eng" },
+  { name: "Magellan Analytics Designer", level: 75, category: "BI & Analytics" },
+  { name: "Flask REST APIs", level: 72, category: "Programming" },
+  { name: "Git / GitHub", level: 82, category: "Programming" },
+  { name: "Jira / Confluence", level: 68, category: "Data Eng" },
 ];
 
 const categories = [
