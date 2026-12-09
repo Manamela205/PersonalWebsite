@@ -11,6 +11,7 @@ import { CertificatesSection } from "../components/certificates-section";
 import { InterestsSection } from "../components/interests-section";
 import { ContactSection } from "../components/contact-section";
 import { Footer } from "../components/footer";
+import { PowerBISection } from "../components/powerbi-section";
 
 export default function Home() {
   return (
@@ -25,6 +26,7 @@ export default function Home() {
         <EducationSection />
         <CertificatesSection />
         <InterestsSection />
+        <PowerBISection />
         <ContactSection />
       </main>
       <Footer />
