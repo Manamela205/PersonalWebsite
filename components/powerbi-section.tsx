@@ -55,7 +55,7 @@ export function PowerBISection() {
         </div>
 
         <p className="mt-4 text-xs text-muted-foreground">
-          If the report requires sign-in, use the “Open in Power BI” button. For public website embedding, publish the report using Power BI&apos;s “Embed in a website or portal” option.
+          If the report requires sign-in, use the “Sign in” button, Contact Lucky Manamela for login Details.
         </p>
       </div>
     </section>
