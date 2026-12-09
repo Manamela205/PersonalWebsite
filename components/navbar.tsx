@@ -17,7 +17,7 @@ const navLinks = [
 export function Navbar() {
 	const [scrolled, setScrolled] = useState(false);
 	const [mobileOpen, setMobileOpen] = useState(false);
-	const { theme, setTheme } = useTheme();
+	const { resolvedTheme, setTheme } = useTheme();
 
 	useEffect(() => {
 		const handleScroll = () => setScrolled(window.scrollY > 20);
@@ -54,15 +54,12 @@ export function Navbar() {
 					))}
 					<button
 						type="button"
-						onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+						onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
 						className="rounded-lg p-2 text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
 						aria-label="Toggle theme"
 					>
-						{theme === "dark" ? (
-							<Sun className="h-4 w-4" />
-						) : (
-							<Moon className="h-4 w-4" />
-						)}
+						<Sun className="h-4 w-4 dark:hidden" />
+						<Moon className="hidden h-4 w-4 dark:block" />
 					</button>
 				</div>
 
@@ -97,6 +94,15 @@ export function Navbar() {
 								{link.label}
 							</a>
 						))}
+						<button
+							type="button"
+							onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
+							className="mt-2 rounded-lg p-2 text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+							aria-label="Toggle theme"
+						>
+							<Sun className="h-4 w-4 dark:hidden" />
+							<Moon className="hidden h-4 w-4 dark:block" />
+						</button>
 					</div>
 				</div>
 			)}
