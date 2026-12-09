@@ -1,8 +1,10 @@
-
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
   basePath: '/PersonalWebsite',
+  turbopack: {
+    root: process.cwd(),
+  },
   typescript: {
     ignoreBuildErrors: true,
   },

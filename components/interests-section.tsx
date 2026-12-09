@@ -1,4 +1,4 @@
-import { Puzzle, CircleDot, HeartPulse, LineChart } from "lucide-react";
+import { Puzzle, CircleDot } from "lucide-react";
 
 const interests = [
   {

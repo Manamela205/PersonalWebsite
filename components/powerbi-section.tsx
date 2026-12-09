@@ -3,7 +3,7 @@
 import { BarChart3, ExternalLink } from "lucide-react";
 
 const powerBiUrl =
-  "https://app.powerbi.com/reportEmbed?reportId=c46b035e-6916-46ed-b3f6-80a6bf8676d3&autoAuth=true&ctid=0c13d8b9-62bd-4461-a7d9-e39161b71509&actionBarEnabled=true&reportCopilotInEmbed=true";
+  "https://app.powerbi.com/reportEmbed?reportId=c46b035e-6916-46ed-b3f6-80a6bf8676d3&autoAuth=true&ctid=0c13d8b9-62bd-4461-a7d9-e39161b71509&actionBarEnabled=true";
 
 export function PowerBISection() {
   return (

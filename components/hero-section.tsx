@@ -65,7 +65,7 @@ export function HeroSection() {
         <div className="relative flex-shrink-0">
           <div className="relative h-64 w-64 overflow-hidden rounded-2xl border-2 border-border md:h-80 md:w-80">
             <Image
-              src="Images/image.jpg"
+              src="/PersonalWebsite/Images/image.jpg"
               alt="Lucky Manamela"
               fill
               className="object-cover"
